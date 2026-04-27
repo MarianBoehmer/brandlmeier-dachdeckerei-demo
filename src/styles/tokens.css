@@ -1,0 +1,98 @@
+/* =====================================================================
+   Design Tokens — Dachdeckerei Brandlmeier
+   Generated from styling-blueprint.json
+   Trade: dachdecker · Warm neutrals · Anthracite + Terrakotta
+   ===================================================================== */
+
+:root {
+  /* ---- Fonts (loaded via Fontshare in <head>) ---- */
+  --font-display: 'Satoshi', system-ui, -apple-system, sans-serif;
+  --font-body: 'Satoshi', system-ui, -apple-system, sans-serif;
+
+  /* ---- Brand Colors ---- */
+  --color-primary: #2A2118;          /* warmer, fast schwarz-brauner Anthrazit */
+  --color-primary-hover: #3d3127;
+  --color-accent: #9B3A26;           /* Dachziegel-Terrakotta */
+  --color-accent-hover: #7d2d1d;
+  --color-on-primary: #FAF7F2;
+  --color-on-accent: #FAF7F2;
+
+  /* ---- Warm Neutral Scale ---- */
+  --color-neutral-50: #FAF7F2;       /* Cremeweiß */
+  --color-neutral-100: #F4EFE7;
+  --color-neutral-200: #E8DFD2;
+  --color-neutral-300: #D4C7B5;
+  --color-neutral-400: #A89980;
+  --color-neutral-500: #7D6E58;
+  --color-neutral-600: #5C5042;
+  --color-neutral-700: #403830;
+  --color-neutral-800: #2A2520;
+  --color-neutral-900: #181410;
+
+  /* ---- Surface ---- */
+  --color-surface: #FAF7F2;
+  --color-surface-elevated: #FFFFFF;
+
+  /* ---- Radii (subtle, handwerk-orientiert) ---- */
+  --radius-base: 4px;
+  --radius-button: 2px;
+  --radius-card: 4px;
+  --radius-lg: 8px;
+
+  /* ---- Shadows (subtle style) ---- */
+  --shadow-sm: 0 1px 2px rgba(24, 20, 16, 0.04), 0 1px 1px rgba(24, 20, 16, 0.03);
+  --shadow-md: 0 2px 4px rgba(24, 20, 16, 0.05), 0 4px 8px rgba(24, 20, 16, 0.04);
+  --shadow-lg: 0 4px 12px rgba(24, 20, 16, 0.07), 0 12px 24px rgba(24, 20, 16, 0.05);
+
+  /* ---- Layout ---- */
+  --section-py: 5rem;            /* 80px */
+  --section-py-lg: 7.5rem;       /* 120px */
+  --container-px: 1.5rem;        /* 24px */
+
+  /* ---- Transitions ---- */
+  --transition-fast: 160ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 240ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 480ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Type Scale (10 sizes) ---- */
+  --text-xs: 0.75rem;       /* 12px */
+  --text-sm: 0.875rem;      /* 14px */
+  --text-base: 1rem;        /* 16px */
+  --text-lg: 1.125rem;      /* 18px */
+  --text-xl: 1.25rem;       /* 20px */
+  --text-2xl: 1.5rem;       /* 24px */
+  --text-3xl: 1.875rem;     /* 30px */
+  --text-4xl: 2.5rem;       /* 40px */
+  --text-5xl: 3.25rem;      /* 52px */
+  --text-6xl: 4rem;         /* 64px */
+  --text-7xl: 5rem;         /* 80px */
+}
+
+/* ---- Base typography defaults ---- */
+html {
+  font-family: var(--font-body);
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-size: var(--text-base);
+  line-height: 1.6;
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--color-primary);
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
